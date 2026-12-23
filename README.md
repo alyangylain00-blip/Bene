@@ -5,7 +5,7 @@
     <style>
         body {
             background: #101020;
-            color: white;
+            color: blue;
             text-align: center;
             font-family: Arial;
             padding-top: 100px;
